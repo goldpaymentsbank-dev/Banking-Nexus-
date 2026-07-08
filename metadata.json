@@ -1,0 +1,6 @@
+{
+  "name": "Nexusbank",
+  "description": "A professional Mexican banking platform with SPEI (STP) and Virtual Card (Pomelo) integration, secure authentication, and real-time transaction webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
